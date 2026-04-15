@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас — БЕРЁЗКА</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: #333; }
+        header { background: #2d5a27; color: white; padding: 1rem; text-align: center; }
+        nav { background: #3e7b37; padding: 0.5rem; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        
+        .container { max-width: 1000px; margin: 20px auto; padding: 0 20px; }
+        
+        /* Секция истории */
+        .history-section { background: #f4f4f4; padding: 30px; border-radius: 15px; margin-bottom: 40px; }
+        .history-section h2 { color: #2d5a27; border-bottom: 2px solid #2d5a27; padding-bottom: 10px; }
+
+        /* Презентация */
+        .presentation-container { 
+            margin: 30px 0; 
+            background: #000; 
+            border-radius: 10px; 
+            overflow: hidden; 
+            position: relative; 
+            padding-top: 56.25%; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .presentation-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+
+        /* Стили для ссылок-блоков летописи */
+        .article-link { text-decoration: none; color: inherit; display: block; }
+        
+        .article-block { 
+            background: white; 
+            border: 1px solid #ddd; 
+            padding: 25px; 
+            border-radius: 10px; 
+            margin-bottom: 25px; 
+            transition: all 0.3s ease; 
+            position: relative;
+        }
+        
+        /* Эффект при наведении на блок-ссылку */
+        .article-link:hover .article-block { 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+            transform: translateY(-5px);
+            border-color: #2d5a27;
+        }
+
+        .article-block h3 { color: #2d5a27; margin-top: 0; border-left: 4px solid #2d5a27; padding-left: 15px; }
+        .year-tag { background: #2d5a27; color: white; padding: 2px 10px; border-radius: 5px; font-size: 0.8rem; float: right; }
+        
+        .read-more { color: #2d5a27; font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px; }
+
+        /* Команда */
+        .team-title { text-align: center; margin: 40px 0 30px; color: #2d5a27; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .member-card { text-align: center; background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .photo-placeholder { width: 100px; height: 100px; background: #e0e0e0; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: #666; }
+
+        footer { background: #2d5a27; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>О нашем лесничестве</h1>
+</header>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="projects.html">Доска почёта</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+
+<div class="container">
+    <section class="history-section">
+        <h2>Наша миссия</h2>
+        <p>Школьное лесничество «Берёзка» — это добровольное объединение учащихся Славкинской средней школы. Мы сочетаем изучение биологии с практической помощью природе: от восстановления лесных массивов до научной работы.</p>
+    </section>
+
+    <h2 style="color: #2d5a27;">Презентация: Путь «Берёзки»</h2>
+    <div class="presentation-container">
+        <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQEGg-k7_j_NRuGdvALqQc7NsGlSUTPktXOWAMSoT1E1ac3uv-alL6cZ-N9Y8fouw/pubembed?start=false&loop=false&delayms=3000" allowfullscreen="true"></iframe>
+    </div>
+
+    <h2 style="color: #2d5a27; margin-top: 40px;">Летопись наших дел</h2>
+    <p style="color: #666; margin-bottom: 20px;">Нажмите на блок, чтобы прочитать подробную историю периода.</p>
+
+    <a href="history-1960.html" class="article-link">
+        <div class="article-block">
+            <span class="year-tag">1960 — 1968</span>
+            <h3>Основание и первые шаги</h3>
+            <p>Узнайте о том, как учитель Ксенофонтов К.В. заложил основы природоохранной деятельности и как создавался первый совет лесничества.</p>
+            <span class="read-more">Читать подробнее →</span>
+        </div>
+    </a>
+
+    <a href="history-1970.html" class="article-link">
+        <div class="article-block">
+            <span class="year-tag">1970 — 1985</span>
+            <h3>Эпоха трудовых свершений</h3>
+            <p>Период рекордных показателей: тысячи килограмм собранных шишек, сотни тысяч сеянцев и признание на уровне Министерства лесного хозяйства РСФСР.</p>
+            <span class="read-more">Читать подробнее →</span>
+        </div>
+    </a>
+
+    <a href="history-2000.html" class="article-link">
+        <div class="article-block">
+            <span class="year-tag">2000 — н.в.</span>
+            <h3>Новая история и научный подход</h3>
+            <p>Современный этап жизни «Березки»: возрождение традиций под руководством Цыпляевой И.А., научные победы и инновации в защите леса.</p>
+            <span class="read-more">Читать подробнее →</span>
+        </div>
+    </a>
+
+    <h2 class="team-title">Наши руководители в разные годы</h2>
+    <div class="team-grid">
+        <div class="member-card">
+            <div class="photo-placeholder">АРХИВ</div>
+            <h3>Ксенофонтов К. В.</h3>
+            <p style="color: #2d5a27; font-weight: bold;">Основатель, учитель биологии</p>
+        </div>
+        <div class="member-card">
+            <div class="photo-placeholder">АРХИВ</div>
+            <h3>Акимов Н. М.</h3>
+            <p style="color: #2d5a27; font-weight: bold;">Учитель географии и биологии</p>
+        </div>
+        <div class="member-card">
+            <div class="photo-placeholder">ФОТО</div>
+            <h3>Цыпляева И. А.</h3>
+            <p style="color: #2d5a27; font-weight: bold;">Руководитель (с 2000 г.)</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Школьное лесничество «БЕРЁЗКА»</p>
+</footer>
+
+</body>
+</html>
